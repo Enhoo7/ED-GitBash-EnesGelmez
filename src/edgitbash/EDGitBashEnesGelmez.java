@@ -10,6 +10,6 @@ public class EDGitBashEnesGelmez {
 		
 		System.out.println("Cambio realizado desde GitHub");
 
-		System.out.println("Trabajando desde ramaDatos");
+		System.out.println("Modificar programa desde GitHub.");
 	}
 }
